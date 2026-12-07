@@ -44,7 +44,7 @@ export const achievements = [
   {
     stat: "750,000",
     detail:
-      "monthly Claude prompts checked against AI usage policy by an Azure service I wrote and cut from $322 to $13 a month",
+      "monthly Claude prompts checked against AI usage policy at 95.8% accuracy by an Azure service I wrote and cut by 96%, from $322 to $13 a month",
   },
   {
     stat: "$207k",
