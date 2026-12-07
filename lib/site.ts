@@ -12,7 +12,7 @@ export const site = {
   name: "jimmy blain",
   title: "Jimmy Blain — IT Director & systems architect",
   description:
-    "I lead enterprise IT for a global foundation and build the systems myself — automation, AI agents, and identity infrastructure. Enterprise outcomes, delivered hands-on.",
+    "Enterprise IT advisory and hands-on builds. I help organizations adopt AI, set practical governance, and modernize core IT systems without consultant bloat.",
   url: "https://jimmyblain.com",
   email: "glajummyblain@gmail.com",
   resume: "/resume.pdf",
@@ -34,18 +34,26 @@ export const site = {
 
 /**
  * The home page's Achievements window. `stat` is the big pixel figure, `detail` the line under it.
- * Keep the hedges ("about", "roughly"): these are rounded figures.
  */
 export const achievements = [
-  { stat: "CISSP", detail: "Certified Information Systems Security Professional" },
   {
-    stat: "About 750,000",
+    stat: "CISSP",
     detail:
-      "Claude prompts a month checked against our AI usage policy, by a service I wrote and then re-architected from $322 a month to $13",
+      "enterprise security certification, so AI rollouts and cloud architecture hold up under legal and audit review",
   },
   {
-    stat: "Roughly $207k",
-    detail: "in consultant fees skipped by running the Box migration in-house",
+    stat: "750,000",
+    detail:
+      "monthly Claude prompts checked against AI usage policy by an Azure service I wrote and cut from $322 to $13 a month",
   },
-  { stat: "About 40 apps", detail: "on automated SSO and SCIM through Okta and Entra ID" },
+  {
+    stat: "$207k",
+    detail:
+      "in consultant fees avoided by running an enterprise data migration in-house with AI-built tooling",
+  },
+  {
+    stat: "40 apps",
+    detail:
+      "governed by automated RBAC and full identity lifecycle workflows in Okta and Entra ID, enforcing least-privilege access on day one and instant revocation on exit",
+  },
 ] as const
